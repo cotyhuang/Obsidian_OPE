@@ -66,6 +66,7 @@ All templates use a **fixed format** and are disclosed on an **annual** basis. B
 
 ## See Also
 
+* [[Basel II vs Basel III Operational Risk Challenges]]
 * [[Business Indicator Calculation]]
 * [[Business Indicator Component]]
 * [[Internal Loss Multiplier]]
